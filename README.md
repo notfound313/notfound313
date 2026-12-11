@@ -1,44 +1,28 @@
-<div id="header" align="center">
-  <img  src="https://media.giphy.com/media/3kPDmoWdBpQPNhCnUG/giphy.gif" width="250" />
-  <div id="badges">
-  <a href="https://www.linkedin.com/in/muhammad-ma-ruf-100703235">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=LinkedIn" alt="LinkedIn Badge"/>
-  </a>  
-  <a href="https://instagram.com/furam.reverse">
-    <img src="https://img.shields.io/badge/Instagram-purple?logo=instagram" alt="Instagram Badge"/>
-  </a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=notfound313&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=notfound313&mode=dark&v=2026-11-11" width="100%" alt="secret's repositories as an aquarium" />
+</picture>
 
-<img src="https://komarev.com/ghpvc/?username=notfound313&label=Profile%20views&color=0e75b6&style=flat" alt="isrealodejobi" />
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-<h1>
-  hey there I'm reverse("furam")
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
-<p>
- <strong> (Fake) </strong> SoftwareEngineer.Parse(<strong>Machine Learning Engineer ?</strong>) (i have no idea why im here)
-</p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=notfound313&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=notfound313&mode=dark&v=2026-11-11" width="100%" alt="About secret: Frontend or full-stack engineer" />
+</picture>
 
+<a href="https://github.com/notfound313/myprojek"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=0&r=myprojek&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=0&r=myprojek&mode=dark&v=2026-11-11" width="49%" alt="myprojek: sistem untuk mengenali sampah organik dan unorganik dengan pre-train model VGG" /></picture></a> <a href="https://github.com/notfound313/data_analysis_python"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=1&r=data_analysis_python&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=1&r=data_analysis_python&mode=dark&v=2026-11-11" width="49%" alt="data_analysis_python: learning data analysis with python on freecodecamp" /></picture></a>
+<a href="https://github.com/notfound313/system-recommmondation"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=2&r=system-recommmondation&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=2&r=system-recommmondation&mode=dark&v=2026-11-11" width="49%" alt="system-recommmondation: build system recommondation with conten based filtering method" /></picture></a> <a href="https://github.com/notfound313/recomm-name-web-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=3&r=recomm-name-web-app&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=notfound313&i=3&r=recomm-name-web-app&mode=dark&v=2026-11-11" width="49%" alt="recomm-name-web-app: this site about recommondation name by description" /></picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=notfound313&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=notfound313&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Python, JavaScript, CSS, HTML, C#" />
+</picture>
 
-<summary><strong>Tools:</strong></summary>
-<p>
-    <img src="https://img.shields.io/badge/Text%20Editor-Visual%20Studio%20Code-blue?&logo=visual%20studio%20code&logoColor=blue" />
-    <img src="https://img.shields.io/badge/Google_Colaboratory-black?logo=googlecolab&logoColor=orange"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=notfound313&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=notfound313&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</p>
+<a href="https://github.com/notfound313">GitHub</a>
 
-<summary><strong>Yosh!</strong></summary>
-<p>
-    - :keyboard: I’m currently learning Data Analytics and Machine Learning. </br>
-    - :speech_balloon: Ask me about anything.</br>   
-    - :cloud: Pronouns: He/Him. </br> 
-<p>
- 
-<!-- 
-<p>
-    <img src="https://github-readme-stats.vercel.app/api?username=notfound313&hide=contribs,prs&show_icons=true&hide_border=true&title_color=000" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notfound313&layout=compact" height=180 />
-</p>
--->
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
